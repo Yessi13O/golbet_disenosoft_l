@@ -95,10 +95,6 @@ app.UseRouting();
 app.UseAuthentication();
 app.UseAuthorization();
 
-
-app.UseAuthentication();   // who are you?  (reads the cookie, builds User)
-app.UseAuthorization();    // may you do this?  (evaluates [Authorize])
-
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");
